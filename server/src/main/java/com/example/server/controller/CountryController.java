@@ -22,7 +22,7 @@ public class CountryController {
 
     @ApiResponse(responseCode = "200",description = "List of countries by continent", content = {@Content(mediaType = "application/json", schema = @Schema(implementation = CountryResponse.class))})
     @GetMapping
-    public ResponseEntity<List<CountryResponse>> getAllCountriesByContinent(@RequestParam(required = true) String continent){
+    public ResponseEntity<List<CountryResponse>> getAllCountriesByContinent(@RequestParam(required = false) String continent){
         List<CountryResponse> countries = countryService.getAllCountriesByContinent(continent);
         return new ResponseEntity<>(countries, HttpStatus.OK);
     }
