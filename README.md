@@ -44,9 +44,9 @@ mvnw.cmd spring-boot:run
 |GET    |/api/v1/booking/my-bookings  |Get a users bookings| - |{""}
 |GET    |/api/v1/continents  |Get all continents from the database| - |{""}
 |GET    |/api/v1/continents/{id}  |Get continent based on the id| - |{""}
-|GET    |/api/v1/countries  |Get all countries by continent |continentName (required)|{""}
+|GET    |/api/v1/countries  |Get all countries by continent |continentName|{""}
 |GET    |/api/v1/countries/{id}  |Get country with id | - |{""}
-|GET    |/api/v1/trips |Get all trips by country| countryName (required), costMin, costMax, category, durationMin, durationMax, pageNo, pageSize|{""}
+|GET    |/api/v1/trips |Get all trips by country| countryName, costMin, costMax, category, durationMin, durationMax, pageNo, pageSize|{""}
 |GET    |/api/v1/trips/{id}  |Get trip with id| - |{""}
 
 
