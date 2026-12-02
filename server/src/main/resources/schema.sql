@@ -1,3 +1,4 @@
+/*Spring Session Schema file*/
 /*
 CREATE TABLE SPRING_SESSION(
     PRIMARY_ID CHAR(36) NOT NULL,
