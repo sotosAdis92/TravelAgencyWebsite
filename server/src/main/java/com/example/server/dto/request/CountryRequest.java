@@ -13,6 +13,8 @@ public record CountryRequest(
         Long population,
         String imageUrl,
         String mapUrl,
+        @NotNull(message = "Continent id cannot be null")
+        @Positive(message = "Continent id must be positive")
         Long continentId
 ) {
 }
